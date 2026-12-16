@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     APP_NAME: str = "DevFlow API"
     ENVIRONMENT: str = "development"
-    DATABASE_URL: str = "sqlite:///./devflow_v2.db"
+    DATABASE_URL: str = "devflow-local-database"
     SECRET_KEY: str = "devflow-local-secret-change-in-production"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 43200
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
