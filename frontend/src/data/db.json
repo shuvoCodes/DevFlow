@@ -1,0 +1,30 @@
+{
+  "roles": [
+    {
+      "id": 1,
+      "name": "admin",
+      "description": "Super Admin with full control over users, roles, and all projects"
+    },
+    {
+      "id": 2,
+      "name": "developer",
+      "description": "Software Developer working on assigned projects and tasks"
+    },
+    {
+      "id": 3,
+      "name": "reviewer",
+      "description": "Team Lead / Code Reviewer who approves or requests changes"
+    }
+  ],
+  "users": [],
+  "projects": [],
+  "project_access": [],
+  "requirements": [],
+  "tasks": [],
+  "subtasks": [],
+  "task_dependencies": [],
+  "reviews": [],
+  "comments": [],
+  "notifications": [],
+  "activity_logs": []
+}

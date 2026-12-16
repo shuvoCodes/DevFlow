@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Noto Sans Bengali", "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #f4faf5;
+    color: #1f2937;
+  }
+}
+
+.devflow-card {
+  @apply bg-white rounded-2xl border border-[#DCECE0] shadow-sm;
+}
